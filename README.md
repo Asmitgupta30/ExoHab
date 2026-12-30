@@ -3,7 +3,7 @@
 
 A comprehensive, automated exoplanet data analysis framework built for large-scale planetary characterization, habitable zone calculations, and diversity analysis.
 
-Originally designed for the **SS4202 — Data Analysis in Astronomy** term project, ExoHabit allows for processing individual systems or entire populations (like the NASA Exoplanet Archive) to estimate planetary habitability, tidal locking, and physical classifications.
+Originally designed for the **SS4202  Data Analysis in Astronomy** term project, ExoHabit allows for processing individual systems or entire populations (like the NASA Exoplanet Archive) to estimate planetary habitability, tidal locking, and physical classifications.
 
 ---
 
@@ -107,11 +107,11 @@ analyzer.save_results(analyzed_df, "my_population.csv")
 
 ##  References incorporated
 
-* Kopparapu, R. K., et al. (2013/2014) — Habitable zones around main-sequence stars.
-* Fulton, B. J., et al. (2017) — The California-Kepler Survey. III. A Gap in the Radius Distribution of Small Planets.
-* Barnes, R., et al. (2015) — The Habitability Index for Transiting Exoplanets.
-* Gladman, B., et al. (1996) — Synchronous Rotation of Earth-mass Planets in the Habitable Zone of Lower-mass Stars.
-* Seager, S. & Mallen-Ornelas, G. (2003) — A Unique Solution of Planet and Star Parameters from an Extrasolar Planet Transit Light Curve.
+* Kopparapu, R. K., et al. (2013/2014)  Habitable zones around main-sequence stars.
+* Fulton, B. J., et al. (2017)  The California-Kepler Survey. III. A Gap in the Radius Distribution of Small Planets.
+* Barnes, R., et al. (2015)  The Habitability Index for Transiting Exoplanets.
+* Gladman, B., et al. (1996)  Synchronous Rotation of Earth-mass Planets in the Habitable Zone of Lower-mass Stars.
+* Seager, S. & Mallen-Ornelas, G. (2003)  A Unique Solution of Planet and Star Parameters from an Extrasolar Planet Transit Light Curve.
 
 ## License
 MIT License. See `LICENSE` for details.
